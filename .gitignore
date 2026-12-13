@@ -1,4 +1,4 @@
-@'
+
 # Python
 __pycache__/
 *.py[cod]
@@ -16,4 +16,6 @@ dist/
 # IDE
 .vscode/
 .idea/
-'@ | Set-Content .gitignore
+
+# Dataset files
+datasets/*.csv
